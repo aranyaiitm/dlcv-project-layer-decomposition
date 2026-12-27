@@ -1,0 +1,10 @@
+
+torch
+torchvision
+ultralytics
+transformers
+accelerate
+pillow
+opencv-python
+numpy
+matplotlib

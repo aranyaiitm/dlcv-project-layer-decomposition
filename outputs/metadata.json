@@ -1,0 +1,71 @@
+{
+    "input_image": "sample_2.jpg",
+    "image_dimensions": [
+        1500,
+        1875
+    ],
+    "depth_order": "descending_median_normalized_depth_heuristic",
+    "depth_interpretation": "relative model score; not metric distance",
+    "overlap_resolution": "highest_detection_confidence_per_pixel",
+    "layers": [
+        {
+            "id": 1,
+            "label": "chair",
+            "confidence": 0.9036923050880432,
+            "depth": 0.8549019694328308,
+            "depth_order": 1,
+            "filename": "layer_01_chair.png"
+        },
+        {
+            "id": 2,
+            "label": "chair",
+            "confidence": 0.7458760738372803,
+            "depth": 0.5686274766921997,
+            "depth_order": 2,
+            "filename": "layer_02_chair.png"
+        },
+        {
+            "id": 4,
+            "label": "dining table",
+            "confidence": 0.534653902053833,
+            "depth": 0.5137255191802979,
+            "depth_order": 3,
+            "filename": "layer_04_dining_table.png"
+        },
+        {
+            "id": 3,
+            "label": "bench",
+            "confidence": 0.5865522027015686,
+            "depth": 0.45098039507865906,
+            "depth_order": 4,
+            "filename": "layer_03_bench.png"
+        },
+        {
+            "id": 5,
+            "label": "bench",
+            "confidence": 0.3859280049800873,
+            "depth": 0.3450980484485626,
+            "depth_order": 5,
+            "filename": "layer_05_bench.png"
+        },
+        {
+            "id": 6,
+            "label": "bench",
+            "confidence": 0.2692756950855255,
+            "depth": 0.2823529541492462,
+            "depth_order": 6,
+            "filename": "layer_06_bench.png"
+        }
+    ],
+    "background": {
+        "filename": "background.png",
+        "median_depth_score": 0.125490203499794
+    },
+    "evaluation": {
+        "reconstruction_mae": 0.0,
+        "reconstruction_mse": 0.0,
+        "reconstruction_psnr_db": null,
+        "reconstruction_psnr_note": "Infinite because MSE is zero",
+        "object_pixel_coverage_percent": 14.804977777777772
+    }
+}
