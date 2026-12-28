@@ -73,8 +73,8 @@ The first sample produced the following results:
 
 | Metric | Result |
 |---|---:|
-| Object instances detected | 6 |
-| Object pixel coverage | 14.80% |
+| Object instances detected | 5 |
+| Object pixel coverage | 14.79% |
 | Reconstruction MAE | 0.0000 |
 | Reconstruction MSE | 0.0000 |
 | Reconstruction PSNR | Infinite |
